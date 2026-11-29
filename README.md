@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->The average person walks the equivalent of five times around the world in a lifetime.<!--/daily-content-->
+> <!--daily-content-->Why did the music teacher go to the ladder? To reach the high notes.<!--/daily-content-->
 
 
 <!-- ## Stats
