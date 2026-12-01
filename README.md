@@ -31,7 +31,7 @@ Also find me on these platforms!
 
 Channel   | Detail
 ----      | -----
-Email     | muhamadajiw71@gmail.com
+Email     | aw@weaji.id
 Linkedin  | [Muhamad Aji Wibisono](https://www.linkedin.com/in/muhamad-awe)
 Twitter   | [@fdicapslock](https://twitter.com/fdicapslock)
 Website   | [Weaji.id](https://weaji.id)
