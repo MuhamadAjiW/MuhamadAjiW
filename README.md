@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->There are only four words in the English language which end in 'dous': tremendous, horrendous, stupendous, and hazardous.<!--/daily-content-->
+> <!--daily-content-->Why did the hipster burn his tongue? He drank his coffee before it was cool.<!--/daily-content-->
 
 
 <!-- ## Stats
