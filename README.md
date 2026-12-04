@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->What do you call a dinosaur with an extensive vocabulary? A thesaurus.<!--/daily-content-->
+> <!--daily-content-->A day on Venus is longer than a year on Venus.<!--/daily-content-->
 
 
 <!-- ## Stats
