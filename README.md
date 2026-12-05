@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->A day on Venus is longer than a year on Venus.<!--/daily-content-->
+> <!--daily-content-->Why did the scarecrow win an award? Because he was outstanding in his field.<!--/daily-content-->
 
 
 <!-- ## Stats
