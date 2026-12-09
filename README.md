@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->Like fingerprints, everyone's tongue print is different.<!--/daily-content-->
+> <!--daily-content-->The fingerprints of a koala are so indistinguishable from humans that they have on occasion been confused at a crime scene.<!--/daily-content-->
 
 
 <!-- ## Stats
