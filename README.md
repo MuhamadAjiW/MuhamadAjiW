@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->The fingerprints of a koala are so indistinguishable from humans that they have on occasion been confused at a crime scene.<!--/daily-content-->
+> <!--daily-content-->Bees can fly higher than Mount Everest.<!--/daily-content-->
 
 
 <!-- ## Stats
