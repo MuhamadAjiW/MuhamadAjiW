@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->Bees can fly higher than Mount Everest.<!--/daily-content-->
+> <!--daily-content-->What do you call a fake noodle? An impasta.<!--/daily-content-->
 
 
 <!-- ## Stats
