@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->What do you call a fake noodle? An impasta.<!--/daily-content-->
+> <!--daily-content-->A snail can sleep for three years.<!--/daily-content-->
 
 
 <!-- ## Stats
