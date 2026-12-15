@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->Facebook has more users than the population of the U.S., China, and Brazil combined.<!--/daily-content-->
+> <!--daily-content-->What do you call a snake who builds things? A boa constructor.<!--/daily-content-->
 
 
 <!-- ## Stats
