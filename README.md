@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->The dot over the letter 'i' and 'j' is called a tittle.<!--/daily-content-->
+> <!--daily-content-->Some bamboo plants can grow almost a meter in just one day.<!--/daily-content-->
 
 
 <!-- ## Stats
