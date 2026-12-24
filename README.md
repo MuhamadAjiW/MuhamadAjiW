@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->Some bamboo plants can grow almost a meter in just one day.<!--/daily-content-->
+> <!--daily-content-->Cleopatra lived closer in time to the moon landing than to the construction of the Great Pyramid of Giza.<!--/daily-content-->
 
 
 <!-- ## Stats
