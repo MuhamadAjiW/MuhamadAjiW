@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->Cleopatra lived closer in time to the moon landing than to the construction of the Great Pyramid of Giza.<!--/daily-content-->
+> <!--daily-content-->Why did the golfer bring two pairs of pants? In case he got a hole in one.<!--/daily-content-->
 
 
 <!-- ## Stats
