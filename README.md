@@ -12,7 +12,7 @@ I enjoy systems development, network, infrastructure, and surprisingly game deve
 </p>
 
 ### I also love learning new and questionable things
-> <!--daily-content-->Do you know that gorilla's scientific name is Gorilla Gorilla Gorilla?<!--/daily-content-->
+> <!--daily-content-->A dragonfly has a lifespan of 24 hours.<!--/daily-content-->
 
 
 <!-- ## Stats
